@@ -1,9 +1,9 @@
 # $Id: e-smith-hosts.spec,v 1.7 2021/01/06 19:54:15 jpp Exp $
 
-Summary: e-smith module for managing hosts entries
-Name: e-smith-hosts
+Summary: smeserver module for managing hosts entries
+Name: smeserver-hosts
 %define version 2.6.0
-%define release 7
+%define release 8
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -21,11 +21,15 @@ BuildRequires: e-smith-devtools
 BuildArchitectures: noarch
 AutoReqProv: no
 
+Provides: e-smith-hosts
 %description
-e-smith module to allow the configuration of the hosts database, which is
+smeserver module to allow the configuration of the hosts database, which is
 used to build the DNS and DHCP configuration.
 
 %changelog
+* Mon Mar 11 2024 rename-e-smith-pkg.sh by Trevor Batley <trevor@batley.id.au> 2.6.0-8.sme
+- Rename to smeserver-hosts [SME: 12359]
+
 * Wed Jul 12 2023 cvs2git.sh aka Brian Read <brianr@koozali.org> 2.6.0-7.sme
 - Roll up patches and move to git repo [SME: 12338]
 

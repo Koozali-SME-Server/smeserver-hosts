@@ -1,6 +1,6 @@
-# Makefile for source rpm: e-smith-hosts
+# Makefile for source rpm: smeserver-hosts
 # $Id: Makefile,v 1.1 2016/02/05 22:56:04 stephdl Exp $
-NAME := e-smith-hosts
+NAME := smeserver-hosts
 SPECFILE = $(firstword $(wildcard *.spec))
 
 define find-makefile-common
