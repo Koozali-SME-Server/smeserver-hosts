@@ -55,9 +55,9 @@ $event = "domain-delete";
 event_link("purge-domain", $event, "04");
 
 #--------------------------------------------------
-# e-smith-hosts-update event
+# smeserver-hosts-update event
 #--------------------------------------------------
-$event="e-smith-hosts-update";
+$event="smeserver-hosts-update";
 
 safe_symlink("restart", "root/etc/e-smith/events/$event/services2adjust/dhcpd");
 safe_symlink("restart", "root/etc/e-smith/events/$event/services2adjust/tinydns");
