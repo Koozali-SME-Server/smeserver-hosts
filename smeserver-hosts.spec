@@ -3,7 +3,7 @@
 Summary: smeserver module for managing hosts entries
 Name: smeserver-hosts
 %define version 11.0.0
-%define release 7
+%define release 8
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -27,6 +27,9 @@ smeserver module to allow the configuration of the hosts database, which is
 used to build the DNS and DHCP configuration.
 
 %changelog
+* Wed Nov 12 2025 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-8.sme
+- cleanup smtp-auth-proxy  [SME: 12833]
+
 * Tue Feb 25 2025 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-7.sme
 - change for tinydns systemd unit [SME: 12945]
 
