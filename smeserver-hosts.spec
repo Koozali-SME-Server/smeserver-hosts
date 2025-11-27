@@ -3,7 +3,7 @@
 Summary: smeserver module for managing hosts entries
 Name: smeserver-hosts
 %define version 11.0.0
-%define release 8
+%define release 9
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -27,6 +27,9 @@ smeserver module to allow the configuration of the hosts database, which is
 used to build the DNS and DHCP configuration.
 
 %changelog
+* Wed Nov 26 2025 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-9.sme
+- remove old server-manager panel [SME: 13337]
+
 * Wed Nov 12 2025 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-8.sme
 - cleanup smtp-auth-proxy  [SME: 12833]
 
